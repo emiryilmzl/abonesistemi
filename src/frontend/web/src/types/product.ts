@@ -1,0 +1,22 @@
+export type Product = {
+  id: string;
+  name: string;
+  slug: string;
+  categoryId: string;
+  brandName: string;
+  description: string;
+  price: number;
+  compareAtPrice?: number;
+  imageUrl: string;
+  gallery?: string[];
+  stock: number;
+  rating: number;
+  reviewCount: number;
+  isAutoshipEligible: boolean;
+  autoshipDiscountPercent: number;
+  defaultAutoshipInterval: 'MONTHLY';
+  minOrderQuantity: number;
+  maxOrderQuantity: number;
+  isActive: boolean;
+  createdAt: string;
+};

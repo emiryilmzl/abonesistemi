@@ -1,0 +1,58 @@
+import type { Category } from '../types/category';
+
+export const mockCategories: Category[] = [
+  {
+    id: 'cat-a',
+    name: 'Kategori A',
+    slug: 'kategori-a',
+    description: 'Günlük ihtiyaçlarınız için temel ürünler. Düzenli kullanıma uygun, otomatik gönderime en çok bağlanan kategori.',
+    imageUrl: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80',
+    isActive: true,
+    sortOrder: 1,
+  },
+  {
+    id: 'cat-b',
+    name: 'Kategori B',
+    slug: 'kategori-b',
+    description: 'Premium kalitede bakım ve kullanım ürünleri. Aylık düzenli gönderim için ideal.',
+    imageUrl: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80',
+    isActive: true,
+    sortOrder: 2,
+  },
+  {
+    id: 'cat-c',
+    name: 'Kategori C',
+    slug: 'kategori-c',
+    description: 'Ev ve yaşam alanı için pratik çözümler. Her ay kapınıza gelsin.',
+    imageUrl: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80',
+    isActive: true,
+    sortOrder: 3,
+  },
+  {
+    id: 'cat-d',
+    name: 'Kategori D',
+    slug: 'kategori-d',
+    description: 'Sağlık ve wellness ürünleri. Düzenli kullanım gerektiren ürünlerde otomatik gönderim avantajı.',
+    imageUrl: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80',
+    isActive: true,
+    sortOrder: 4,
+  },
+  {
+    id: 'cat-e',
+    name: 'Kategori E',
+    slug: 'kategori-e',
+    description: 'Teknoloji ve aksesuar ürünleri. Tek seferlik veya düzenli gönderim seçenekleriyle.',
+    imageUrl: 'https://images.unsplash.com/photo-1491933382434-500287f9b54b?auto=format&fit=crop&w=600&q=80',
+    isActive: true,
+    sortOrder: 5,
+  },
+  {
+    id: 'cat-f',
+    name: 'Kategori F',
+    slug: 'kategori-f',
+    description: 'Özel koleksiyon ve sınırlı üretim ürünleri. Sezonluk fırsatlarla otomatik gönderime uygun.',
+    imageUrl: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80',
+    isActive: true,
+    sortOrder: 6,
+  },
+];

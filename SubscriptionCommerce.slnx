@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/backend/">
+    <Project Path="src/backend/SubscriptionCommerce.Api/SubscriptionCommerce.Api.csproj" />
+    <Project Path="src/backend/SubscriptionCommerce.Application/SubscriptionCommerce.Application.csproj" />
+    <Project Path="src/backend/SubscriptionCommerce.Domain/SubscriptionCommerce.Domain.csproj" />
+    <Project Path="src/backend/SubscriptionCommerce.Infrastructure/SubscriptionCommerce.Infrastructure.csproj" />
+  </Folder>
+</Solution>
